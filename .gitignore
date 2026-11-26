@@ -1,0 +1,28 @@
+# RAW DATA 
+01_RAW_DATA/
+*.csv
+*.pkl
+
+
+# PYTHON TEMPORARY FILES
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# OUTPUTS (Optional - can be regenerated)
+ 03_OUTPUTS/
+
+# SYSTEM FILES
+Thumbs.db
+*.log
+
+# IDE FILES
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,27 @@
+DIABETES OUTCOME CLASSIFICATION
+===============================
+
+Preferred model by training CV AUC: LogisticRegression
+  Best mean CV AUC: 0.835
+
+Test performance of that model:
+  ROC-AUC:     0.836
+  Accuracy:    0.740
+  Sensitivity: 0.519
+  Specificity: 0.860
+  Precision:   0.667
+  F1:          0.583
+
+Descriptive test-set comparison:
+  Highest observed test ROC-AUC: LogisticRegression (0.836).
+  Small differences on one split do not establish reliable model superiority.
+
+Random Forest impurity-based importance:
+  Top three features: glucose, mass, age_glucose_ratio.
+  Importance describes this fitted model and does not establish causation.
+
+Limitations:
+  This classifies the dataset's diabetes outcome; it is not a validated future-risk prediction tool.
+  Calibration and external validation were not assessed.
+  Test results have been inspected during project development.
+  Results are educational and do not establish clinical suitability.

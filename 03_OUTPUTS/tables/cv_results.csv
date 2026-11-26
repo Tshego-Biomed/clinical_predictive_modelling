@@ -1,0 +1,4 @@
+Model,Best_CV_AUC,CV_AUC_SD,Best_Parameters
+LogisticRegression,0.8350274334484862,0.02578220913041957,"{""model__C"": 1}"
+RandomForest,0.8113493192440562,0.021886284251448576,"{""model__max_depth"": 10, ""model__n_estimators"": 200}"
+XGBoost,0.798169071326966,0.022112794010232462,"{""model__max_depth"": 3, ""model__n_estimators"": 50}"
